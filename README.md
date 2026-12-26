@@ -4,13 +4,13 @@
 
 I build modern, fast, and responsive mobile applications using Flutter and Dart.
 
-## 🛠️ Skills & Technologies
+### 🛠️ Skills & Technologies
 
 - **Mobile:** Flutter, Dart
 - **Backend & Database:** REST API, Firebase
 - **Tools & Environments:** Git, GitHub, VS Code, Android Studio
 
-## 🚀 Selected Projects
+### 🚀 Selected Projects
 
 ### 1. [Project Name]
 - **Technologies:** Flutter, [Others]
